@@ -1,12 +1,26 @@
 {
-  "updatedAt": "2026-11-25T18:43:55.103070Z",
-  "count": 77,
+  "updatedAt": "2026-12-02T23:33:43.874376Z",
+  "count": 78,
   "posts": [
     {
       "source": "youtube",
-      "slug": "the-king-they-thought-they-wanted",
+      "slug": "king-of-kings-part-2-solomon",
       "type": "video",
-      "title": "The King They Thought They Wanted",
+      "title": "King of Kings - Part 2 : Solomon",
+      "date": "2026-12-01",
+      "description": null,
+      "excerpt": "",
+      "youtube_id": "73bzITvJjdA",
+      "youtube_url": "https://www.youtube.com/watch?v=73bzITvJjdA",
+      "thumbnail": "https://i.ytimg.com/vi/73bzITvJjdA/hqdefault.jpg",
+      "featured": false,
+      "html_body": "<p>Video embed available.</p>"
+    },
+    {
+      "source": "youtube",
+      "slug": "king-of-kings-part-1-saul-david",
+      "type": "video",
+      "title": "King of Kings - Part 1: Saul & David",
       "date": "2026-11-25",
       "description": null,
       "excerpt": "",
