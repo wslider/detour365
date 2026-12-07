@@ -866,8 +866,8 @@
     {
     "id": 97,
     "date": "2026 December 05",
-    "title": "#97: The People’s King",
-    "passage": "Luke 2:8-20; Isaiah 9:6-7",
+    "title": "#97: Melchizedek",
+    "passage": "Genesis 14:18-20",
     "series": "King of Kings",
     "bible_gateway_link": "https://www.biblegateway.com/passage/?search=Luke+2%3A8-20&version=NIV",
     "spotify_link": "https://open.spotify.com/show/4pPy7ulDhZZjPmnqhcijOd"
@@ -875,6 +875,15 @@
     {
     "id": 98,
     "date": "2026 December 12",
+    "title": "#97: The People’s King",
+    "passage": "Luke 2:8-20; Isaiah 9:6-7",
+    "series": "King of Kings",
+    "bible_gateway_link": "https://www.biblegateway.com/passage/?search=Luke+2%3A8-20&version=NIV",
+    "spotify_link": "https://open.spotify.com/show/4pPy7ulDhZZjPmnqhcijOd"
+    },
+    {
+    "id": 99,
+    "date": "2026 December 26",
     "title": "#98: The Humble King",
     "passage": "Luke 2:22-40; Malachi 3:1",
     "series": "King of Kings",
@@ -882,17 +891,16 @@
     "spotify_link": "https://open.spotify.com/show/4pPy7ulDhZZjPmnqhcijOd"
     },
     {
-    "id": 99,
-    "date": "2026 December 26",
-    "title": "#99: The King the Nations Seek",
+    "id": 100,
+    "date": "2027 January 02",
     "passage": "Matthew 2:1-12; Isaiah 60:1-6; Micah 5:2",
     "series": "King of Kings",
     "bible_gateway_link": "https://www.biblegateway.com/passage/?search=Matthew+2&version=NIV",
     "spotify_link": "https://open.spotify.com/show/4pPy7ulDhZZjPmnqhcijOd"
     },
     {
-    "id": 100,
-    "date": "2027 January 02",
+    "id": 101,
+    "date": "2027 January 09",
     "title": "#100: King of Kings",
     "passage": "Revelation 19:11-16; Philippians 2:5-11; Hebrews 8:7-13",
     "series": "King of Kings",
