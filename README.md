@@ -1,129 +1,118 @@
-```markdown
 # Detour 365
 
-Website for the **Detour 365** Bible study project and podcast.
+[![Live Site](https://img.shields.io/badge/Live%20Site-detour365.org-blue)](https://detour365.org/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-wslider.github.io-green)](https://wslider.github.io/detour365/)
 
-**Live site:** [williamslider.com/detour365](https://williamslider.com/detour365/)  
+Static website and supporting tooling for the **Detour 365** Bible study project and podcast.  
+The site serves weekly studies, episode archives, verse of the day, prayer requests, statistics, and related content.
+
+![Detour 365](https://raw.githubusercontent.com/wslider/detour365/main/images/hurricane-ridge-olymipic.jpg)
+
+**Live site:** [detour365.org](https://detour365.org/)  
 **GitHub Pages:** [wslider.github.io/detour365](https://wslider.github.io/detour365/)
 
-Detour 365 is a Bible study built around finding God’s path in everyday life—through the wisdom, mysteries, and narratives of Scripture. The site is the public home for weekly studies, the podcast, verse of the day, archives, and episode stats.
+## Features
 
-## Listen & watch
+| Feature | Description | Key Files |
+|---------|-------------|-----------|
+| **Home** | Proverbs 3:5–6, latest episode, verse of the day, current week’s study | `index.html`, `js/thisWeek.js`, `js/youtube.js` |
+| **Verse of the Day** | Daily verse with shareable image generation (html2canvas + Web Share API) | `js/daily.js`, `data/daily.json` |
+| **Episode Archive** | Searchable/filterable archive driven by JSON | `archives.html`, `js/archives.js`, `data/podcast.json` |
+| **Statistics** | Charts for books, literary types, episode counts, and word cloud | `stats.html`, `python/stats.py`, `plots/` |
+| **Prayer Requests** | Add / view prayer requests (HTMX + Cloudflare Functions API) | `prayer.html`, `functions/api/` |
+| **About** | Ministry timeline (Detour 239 → Detour 365) | `about.html` |
+| **Newsletter & Blog** | Supporting pages for updates | `newsletter.html`, `blog.html` |
+| **YouTube Integration** | Latest video embed via RSS-to-JSON; embed generation scripts | `js/youtube.js`, `python/youtube_embeds.py` |
+| **Content Pipeline** | JSON/CSV driven content + Python generation for charts and automation | `data/`, `python/` |
 
-- [Spotify](https://open.spotify.com/show/4pPy7ulDhZZjPmnqhcijOd)
-- [YouTube — Detour 365 Podcast](https://youtube.com/playlist?list=PL8R2K5XKZ16PmOpxBkGxx3rex23EqVKZr)
+### Tech Stack
 
-## Pages
+- **Frontend**: Plain HTML, CSS, vanilla JavaScript (ES modules)
+- **Interactivity**: HTMX (prayer page), html2canvas (verse share images)
+- **Backend / Edge**: Cloudflare Workers Static Assets + Functions (`wrangler.jsonc`, `functions/api/`)
+- **Data**: JSON (`podcast.json`, `daily.json`) and CSV (`bible_books.csv`)
+- **Analytics & Charts**: Python (pandas, matplotlib, seaborn, wordcloud) → static images in `plots/`
+- **Hosting**: Cloudflare Workers Static Assets (primary at detour365.org) + GitHub Pages
+- **Automation**: Python scripts for stats, YouTube embeds, newsletter subscriber queries (D1)
 
-| Page | Purpose |
-| --- | --- |
-| [`index.html`](index.html) | Home: Proverbs 3:5–6, latest YouTube episode, verse of the day, this week’s study |
-| [`about.html`](about.html) | Timeline of the ministry (Detour 239 → Detour 365) |
-| [`archives.html`](archives.html) | Episode archive driven by `data/podcast.json` |
-| [`stats.html`](stats.html) | Charts of books, literary types, and episode counts |
-
-## Project story (short)
-
-- **2017** — Detour 239 YouTube channel begins  
-- **2019** — In-person study starts at Breckenridge Chapel, Louisville, KY  
-- **2020** — Group keeps meeting through the shutdowns  
-- **2023** — Chapel closes; the work becomes **Detour 365** (live Proverbs 3:5–6 each day); podcast launches on Spotify  
-- **2024** — Hybrid in-person / online studies; full episodes on YouTube; *Humanity of God* series  
-- **2025–** — Ongoing weekly studies
-
-## Tech stack
-
-Static site. No frontend framework and no server at request time.
-
-- **HTML / CSS / vanilla JS** — pages in the repo root; styles in `css/`; ES modules in `js/`
-- **JSON / CSV content** — `data/daily.json` (verse of the day), `data/podcast.json` (episodes), `data/bible_books.csv` (book metadata)
-- **Latest YouTube video** — channel RSS via rss2json, then an embed (`js/youtube.js`)
-- **Verse share image** — hidden card + html2canvas in `js/daily.js` (PNG download; Web Share API on mobile)
-- **Episode charts** — `python/stats.py` with pandas, matplotlib, and seaborn → `plots/`
-- **Hosting** — Cloudflare Workers Static Assets (`wrangler.jsonc`) and GitHub Pages
-- **Observability** — enabled in Wrangler (foundation for public traffic stats later)
-
-## Repo layout
+## Repository Structure
 
 ```
 detour365/
-├── index.html, about.html, archives.html, stats.html
+├── index.html, about.html, archives.html, stats.html, prayer.html, ...
 ├── css/
-├── js/
-│   ├── script.js
-│   ├── utils.js
-│   ├── daily.js           # verse of the day + share image
-│   ├── latestEpisode.js
-│   ├── thisWeek.js
-│   ├── youtube.js
-│   ├── archives.js
-│   └── about.js
-├── data/
-│   ├── daily.json
-│   ├── podcast.json
-│   ├── bible_books.csv
-│   └── podcast.ipynb
+├── js/                  # daily.js, youtube.js, archives.js, thisWeek.js, ...
+├── data/                # podcast.json, daily.json, bible_books.csv
 ├── images/
-├── plots/                 # generated by python/stats.py
-├── python/
-│   └── stats.py
-├── requirements.txt
-└── wrangler.jsonc
+├── plots/               # generated charts (book_counts, category_counts, wordcloud, etc.)
+├── python/              # stats.py, youtube_embeds.py, auto_email_list.py, ...
+├── functions/api/       # Cloudflare Functions (prayer requests, etc.)
+├── wrangler.jsonc
+└── requirements.txt
 ```
 
-## Local preview
+## Local Development
 
-No build step.
+No build step required for the static site.
 
 ```bash
+# Preview the site
 python3 -m http.server 8080
+# → http://localhost:8080
 ```
 
-Visit `http://localhost:8080`.
-
-## Update content
-
-1. **Episodes** — add or edit entries in `data/podcast.json`.  
-2. **Verse of the day** — update `data/daily.json`.  
-3. **Stats charts** — after episode data changes:
+For Python tooling (charts, etc.):
 
 ```bash
 python3 -m venv .venv
-source .venv/bin/activate   # Windows: .venv\Scripts\activate
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python python/stats.py
 ```
 
-Commit updated files under `plots/`.
+## Updating Content
 
-## Deploy
+1. **Episodes** — Edit `data/podcast.json`
+2. **Verse of the day** — Update `data/daily.json`
+3. **Charts** — Run `python python/stats.py` and commit the updated files in `plots/`
+4. **Prayer / other API-backed features** — Handled via Cloudflare Functions + D1
+
+## Deployment
 
 ```bash
 npx wrangler deploy
 ```
 
-GitHub Pages can serve the same static files from `main`. Prefer one canonical URL (`https://williamslider.com/detour365/`) in meta tags and image paths.
+Primary hosting is Cloudflare Workers Static Assets at **detour365.org**.  
+GitHub Pages also serves the static assets from `main`. Prefer the canonical domain (`https://detour365.org/`) in meta tags and asset paths.
 
-## Planned updates
+## Possible Future Features
 
-**Verse of the day image**  
-Today “Share Verse as Image” snapshots a hidden card with html2canvas, always on the same trail photo, then downloads a PNG (and tries native share on phones). Next version should preview the card first, offer square and story sizes, pull an optional background from `daily.json`, draw text on a real canvas (more reliable than a DOM screenshot), use canonical `williamslider.com` image URLs, and fall back to copy-text if share fails.
-
-**Website traffic on Stats**  
-`stats.html` is study stats only (books, literary types, episode count). Plan: cookieless Cloudflare Web Analytics on the live site, a scheduled export to `data/traffic.json` (totals only—no visitor IDs), and a second section on Stats for page views and top paths. Keep ministry charts and traffic charts labeled separately.
+- Improved verse-of-the-day image generation (true canvas drawing, multiple aspect ratios, preview, optional backgrounds from `daily.json`)
+- Cookieless Cloudflare Web Analytics with aggregated traffic data surfaced on the Stats page
+- Richer prayer request features (moderation, notifications, archival)
+- Automated newsletter generation and sending (building on existing D1 subscriber queries)
+- Search across episodes and studies
+- Mobile-optimized sharing and offline support
+- Additional study series tooling and series landing pages
 
 ## Contributing
 
-This is a personal ministry site. Useful PRs: typos, episode metadata, accessibility, verse-card layout, or traffic aggregation.
+This is a personal ministry project. Useful contributions include:
 
-1. Branch from `main`  
-2. Keep the public site static and dependency-light  
-3. Do not commit API tokens or analytics secrets  
+- Content corrections or episode metadata improvements
+- Accessibility and responsive design fixes
+- Verse card / share image improvements
+- Documentation or small tooling enhancements
 
-## License & copyright
+1. Branch from `main`
+2. Keep the public site static and dependency-light where possible
+3. Do not commit secrets, API tokens, or analytics credentials
+
+## License & Copyright
 
 Site content © William Slider.  
-Scripture quotations follow the translations credited on the site and in episode notes (NIV / ESV / WEB as used).
+Scripture quotations follow the translations used in the episodes (NIV / ESV / WEB as credited).
 
 ---
 
@@ -132,4 +121,3 @@ Scripture quotations follow the translations credited on the site and in episode
 > in all your ways submit to him,  
 > and he will make your paths straight.  
 > — Proverbs 3:5–6 (NIV)
-```
