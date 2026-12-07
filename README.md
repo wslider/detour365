@@ -6,8 +6,6 @@
 Static website and supporting tooling for the **Detour 365** Bible study project and podcast.  
 The site serves weekly studies, episode archives, verse of the day, prayer requests, statistics, and related content.
 
-![Detour 365](https://raw.githubusercontent.com/wslider/detour365/main/images/hurricane-ridge-olymipic.jpg)
-
 **Live site:** [detour365.org](https://detour365.org/)  
 **GitHub Pages:** [wslider.github.io/detour365](https://wslider.github.io/detour365/)
 
@@ -113,6 +111,8 @@ This is a personal ministry project. Useful contributions include:
 
 Site content © William Slider.  
 Scripture quotations follow the translations used in the episodes (NIV / ESV / WEB as credited).
+
+![Detour 365](https://raw.githubusercontent.com/wslider/detour365/main/images/detour365-logo-square.jpeg)
 
 ---
 
