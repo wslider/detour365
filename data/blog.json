@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-07T18:27:58.946337Z",
-  "count": 78,
+  "updatedAt": "2026-12-11T17:12:05.158239Z",
+  "count": 79,
   "posts": [
+    {
+      "source": "youtube",
+      "slug": "king-of-kings-part-3-melchizedek",
+      "type": "video",
+      "title": "King of Kings - part 3 : Melchizedek",
+      "date": "2026-12-09",
+      "description": null,
+      "excerpt": "",
+      "youtube_id": "95qRVL_-gE4",
+      "youtube_url": "https://www.youtube.com/watch?v=95qRVL_-gE4",
+      "thumbnail": "https://i.ytimg.com/vi/95qRVL_-gE4/hqdefault.jpg",
+      "card_bg": "#6a667d",
+      "featured": false,
+      "html_body": "<p>Video embed available.</p>"
+    },
     {
       "source": "youtube",
       "slug": "king-of-kings-part-2-solomon",
@@ -13,6 +28,7 @@
       "youtube_id": "73bzITvJjdA",
       "youtube_url": "https://www.youtube.com/watch?v=73bzITvJjdA",
       "thumbnail": "https://i.ytimg.com/vi/73bzITvJjdA/hqdefault.jpg",
+      "card_bg": "#24282b",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -27,6 +43,7 @@
       "youtube_id": "rnlfcJqvNos",
       "youtube_url": "https://www.youtube.com/watch?v=rnlfcJqvNos",
       "thumbnail": "https://i.ytimg.com/vi/rnlfcJqvNos/hqdefault.jpg",
+      "card_bg": "#737d92",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -41,6 +58,7 @@
       "youtube_id": "mB-GWiD0Js4",
       "youtube_url": "https://www.youtube.com/watch?v=mB-GWiD0Js4",
       "thumbnail": "https://i.ytimg.com/vi/mB-GWiD0Js4/hqdefault.jpg",
+      "card_bg": "#312e27",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -55,6 +73,7 @@
       "youtube_id": "DWsj8oPMOns",
       "youtube_url": "https://www.youtube.com/watch?v=DWsj8oPMOns",
       "thumbnail": "https://i.ytimg.com/vi/DWsj8oPMOns/hqdefault.jpg",
+      "card_bg": "#272a2f",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -69,6 +88,7 @@
       "youtube_id": "M3VsY7UN-r0",
       "youtube_url": "https://www.youtube.com/watch?v=M3VsY7UN-r0",
       "thumbnail": "https://i.ytimg.com/vi/M3VsY7UN-r0/hqdefault.jpg",
+      "card_bg": "#21212b",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -83,6 +103,7 @@
       "youtube_id": "it7aC_2DrIg",
       "youtube_url": "https://www.youtube.com/watch?v=it7aC_2DrIg",
       "thumbnail": "https://i.ytimg.com/vi/it7aC_2DrIg/hqdefault.jpg",
+      "card_bg": "#2e3140",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -97,6 +118,7 @@
       "youtube_id": "FQFk6aME2FY",
       "youtube_url": "https://www.youtube.com/watch?v=FQFk6aME2FY",
       "thumbnail": "https://i.ytimg.com/vi/FQFk6aME2FY/hqdefault.jpg",
+      "card_bg": "#19203a",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -111,6 +133,7 @@
       "youtube_id": "xR_nhyATxPQ",
       "youtube_url": "https://www.youtube.com/watch?v=xR_nhyATxPQ",
       "thumbnail": "https://i.ytimg.com/vi/xR_nhyATxPQ/hqdefault.jpg",
+      "card_bg": "#23272a",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -125,6 +148,7 @@
       "youtube_id": "N5okEGdAbaM",
       "youtube_url": "https://www.youtube.com/watch?v=N5okEGdAbaM",
       "thumbnail": "https://i.ytimg.com/vi/N5okEGdAbaM/hqdefault.jpg",
+      "card_bg": "#324673",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -139,6 +163,7 @@
       "youtube_id": "OSyLi2ZvRYY",
       "youtube_url": "https://www.youtube.com/watch?v=OSyLi2ZvRYY",
       "thumbnail": "https://i.ytimg.com/vi/OSyLi2ZvRYY/hqdefault.jpg",
+      "card_bg": "#373a30",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -153,6 +178,7 @@
       "youtube_id": "7zTIHCe_dcc",
       "youtube_url": "https://www.youtube.com/watch?v=7zTIHCe_dcc",
       "thumbnail": "https://i.ytimg.com/vi/7zTIHCe_dcc/hqdefault.jpg",
+      "card_bg": "#213141",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -167,6 +193,7 @@
       "youtube_id": "BBKewCJbog0",
       "youtube_url": "https://www.youtube.com/watch?v=BBKewCJbog0",
       "thumbnail": "https://i.ytimg.com/vi/BBKewCJbog0/hqdefault.jpg",
+      "card_bg": "#232027",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -181,6 +208,7 @@
       "youtube_id": "jR92KBiGqDc",
       "youtube_url": "https://www.youtube.com/watch?v=jR92KBiGqDc",
       "thumbnail": "https://i.ytimg.com/vi/jR92KBiGqDc/hqdefault.jpg",
+      "card_bg": "#556a6f",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -195,6 +223,7 @@
       "youtube_id": "-Rvy2MIhazE",
       "youtube_url": "https://www.youtube.com/watch?v=-Rvy2MIhazE",
       "thumbnail": "https://i.ytimg.com/vi/-Rvy2MIhazE/hqdefault.jpg",
+      "card_bg": "#1b1d32",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -209,6 +238,7 @@
       "youtube_id": "LPn7MThwyS8",
       "youtube_url": "https://www.youtube.com/watch?v=LPn7MThwyS8",
       "thumbnail": "https://i.ytimg.com/vi/LPn7MThwyS8/hqdefault.jpg",
+      "card_bg": "#212026",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -223,6 +253,7 @@
       "youtube_id": "uwndLDnciww",
       "youtube_url": "https://www.youtube.com/watch?v=uwndLDnciww",
       "thumbnail": "https://i.ytimg.com/vi/uwndLDnciww/hqdefault.jpg",
+      "card_bg": "#35435d",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -237,6 +268,7 @@
       "youtube_id": "jXoFgTIFyMA",
       "youtube_url": "https://www.youtube.com/watch?v=jXoFgTIFyMA",
       "thumbnail": "https://i.ytimg.com/vi/jXoFgTIFyMA/hqdefault.jpg",
+      "card_bg": "#383a44",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -251,6 +283,7 @@
       "youtube_id": "abeA8gB6dP8",
       "youtube_url": "https://www.youtube.com/watch?v=abeA8gB6dP8",
       "thumbnail": "https://i.ytimg.com/vi/abeA8gB6dP8/hqdefault.jpg",
+      "card_bg": "#503d3f",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -265,6 +298,7 @@
       "youtube_id": "f3bHUrV6yvY",
       "youtube_url": "https://www.youtube.com/watch?v=f3bHUrV6yvY",
       "thumbnail": "https://i.ytimg.com/vi/f3bHUrV6yvY/hqdefault.jpg",
+      "card_bg": "#2b3b5c",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -279,6 +313,7 @@
       "youtube_id": "P-JJ47bWhVQ",
       "youtube_url": "https://www.youtube.com/watch?v=P-JJ47bWhVQ",
       "thumbnail": "https://i.ytimg.com/vi/P-JJ47bWhVQ/hqdefault.jpg",
+      "card_bg": "#2e3830",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -293,6 +328,7 @@
       "youtube_id": "bjblCJsMDXo",
       "youtube_url": "https://www.youtube.com/watch?v=bjblCJsMDXo",
       "thumbnail": "https://i.ytimg.com/vi/bjblCJsMDXo/hqdefault.jpg",
+      "card_bg": "#253747",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -307,6 +343,7 @@
       "youtube_id": "VCKalkECuIk",
       "youtube_url": "https://www.youtube.com/watch?v=VCKalkECuIk",
       "thumbnail": "https://i.ytimg.com/vi/VCKalkECuIk/hqdefault.jpg",
+      "card_bg": "#484855",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -321,6 +358,7 @@
       "youtube_id": "sISz99b822g",
       "youtube_url": "https://www.youtube.com/watch?v=sISz99b822g",
       "thumbnail": "https://i.ytimg.com/vi/sISz99b822g/hqdefault.jpg",
+      "card_bg": "#212227",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -335,6 +373,7 @@
       "youtube_id": "u3n2Oq-eChc",
       "youtube_url": "https://www.youtube.com/watch?v=u3n2Oq-eChc",
       "thumbnail": "https://i.ytimg.com/vi/u3n2Oq-eChc/hqdefault.jpg",
+      "card_bg": "#454754",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -349,6 +388,7 @@
       "youtube_id": "IWM_jPYbSNc",
       "youtube_url": "https://www.youtube.com/watch?v=IWM_jPYbSNc",
       "thumbnail": "https://i.ytimg.com/vi/IWM_jPYbSNc/hqdefault.jpg",
+      "card_bg": "#4e596b",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -363,6 +403,7 @@
       "youtube_id": "VLQlHpfq9c8",
       "youtube_url": "https://www.youtube.com/watch?v=VLQlHpfq9c8",
       "thumbnail": "https://i.ytimg.com/vi/VLQlHpfq9c8/hqdefault.jpg",
+      "card_bg": "#5e627b",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -377,6 +418,7 @@
       "youtube_id": "skOfH2HDhM4",
       "youtube_url": "https://www.youtube.com/watch?v=skOfH2HDhM4",
       "thumbnail": "https://i.ytimg.com/vi/skOfH2HDhM4/hqdefault.jpg",
+      "card_bg": "#22202d",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -391,6 +433,7 @@
       "youtube_id": "q0xAPUoJ99s",
       "youtube_url": "https://www.youtube.com/watch?v=q0xAPUoJ99s",
       "thumbnail": "https://i.ytimg.com/vi/q0xAPUoJ99s/hqdefault.jpg",
+      "card_bg": "#2c2b3b",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -405,6 +448,7 @@
       "youtube_id": "snU38eicVqs",
       "youtube_url": "https://www.youtube.com/watch?v=snU38eicVqs",
       "thumbnail": "https://i.ytimg.com/vi/snU38eicVqs/hqdefault.jpg",
+      "card_bg": "#1f201b",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -419,6 +463,7 @@
       "youtube_id": "iccZUEX0dG4",
       "youtube_url": "https://www.youtube.com/watch?v=iccZUEX0dG4",
       "thumbnail": "https://i.ytimg.com/vi/iccZUEX0dG4/hqdefault.jpg",
+      "card_bg": "#36392d",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -433,6 +478,7 @@
       "youtube_id": "i4XsC67nXSg",
       "youtube_url": "https://www.youtube.com/watch?v=i4XsC67nXSg",
       "thumbnail": "https://i.ytimg.com/vi/i4XsC67nXSg/hqdefault.jpg",
+      "card_bg": "#221f18",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -447,6 +493,7 @@
       "youtube_id": "vSYoHrdRgas",
       "youtube_url": "https://www.youtube.com/watch?v=vSYoHrdRgas",
       "thumbnail": "https://i.ytimg.com/vi/vSYoHrdRgas/hqdefault.jpg",
+      "card_bg": "#3a3f5c",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -461,6 +508,7 @@
       "youtube_id": "fL-1hUP14i8",
       "youtube_url": "https://www.youtube.com/watch?v=fL-1hUP14i8",
       "thumbnail": "https://i.ytimg.com/vi/fL-1hUP14i8/hqdefault.jpg",
+      "card_bg": "#302d58",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -475,6 +523,7 @@
       "youtube_id": "151gUcS_ETs",
       "youtube_url": "https://www.youtube.com/watch?v=151gUcS_ETs",
       "thumbnail": "https://i.ytimg.com/vi/151gUcS_ETs/hqdefault.jpg",
+      "card_bg": "#324884",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -489,6 +538,7 @@
       "youtube_id": "lCN9qKqKP7E",
       "youtube_url": "https://www.youtube.com/watch?v=lCN9qKqKP7E",
       "thumbnail": "https://i.ytimg.com/vi/lCN9qKqKP7E/hqdefault.jpg",
+      "card_bg": "#2e303f",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -503,6 +553,7 @@
       "youtube_id": "T6ds0yA2PlU",
       "youtube_url": "https://www.youtube.com/watch?v=T6ds0yA2PlU",
       "thumbnail": "https://i.ytimg.com/vi/T6ds0yA2PlU/hqdefault.jpg",
+      "card_bg": "#343957",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -517,6 +568,7 @@
       "youtube_id": "I1y_Z0Pxj64",
       "youtube_url": "https://www.youtube.com/watch?v=I1y_Z0Pxj64",
       "thumbnail": "https://i.ytimg.com/vi/I1y_Z0Pxj64/hqdefault.jpg",
+      "card_bg": "#362c23",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -531,6 +583,7 @@
       "youtube_id": "rFgjKY0Rmwo",
       "youtube_url": "https://www.youtube.com/watch?v=rFgjKY0Rmwo",
       "thumbnail": "https://i.ytimg.com/vi/rFgjKY0Rmwo/hqdefault.jpg",
+      "card_bg": "#20222e",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -545,6 +598,7 @@
       "youtube_id": "fU3cP-xozLY",
       "youtube_url": "https://www.youtube.com/watch?v=fU3cP-xozLY",
       "thumbnail": "https://i.ytimg.com/vi/fU3cP-xozLY/hqdefault.jpg",
+      "card_bg": "#252130",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -559,6 +613,7 @@
       "youtube_id": "FQX9qwjVzoU",
       "youtube_url": "https://www.youtube.com/watch?v=FQX9qwjVzoU",
       "thumbnail": "https://i.ytimg.com/vi/FQX9qwjVzoU/hqdefault.jpg",
+      "card_bg": "#211d1c",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -573,6 +628,7 @@
       "youtube_id": "8L6Rvo6oIYU",
       "youtube_url": "https://www.youtube.com/watch?v=8L6Rvo6oIYU",
       "thumbnail": "https://i.ytimg.com/vi/8L6Rvo6oIYU/hqdefault.jpg",
+      "card_bg": "#3b3944",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -587,6 +643,7 @@
       "youtube_id": "7gLDh3roZZY",
       "youtube_url": "https://www.youtube.com/watch?v=7gLDh3roZZY",
       "thumbnail": "https://i.ytimg.com/vi/7gLDh3roZZY/hqdefault.jpg",
+      "card_bg": "#1a275c",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -601,6 +658,7 @@
       "youtube_id": "mnsg-OfRez8",
       "youtube_url": "https://www.youtube.com/watch?v=mnsg-OfRez8",
       "thumbnail": "https://i.ytimg.com/vi/mnsg-OfRez8/hqdefault.jpg",
+      "card_bg": "#445076",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -615,6 +673,7 @@
       "youtube_id": "QjRsVCbzd_Q",
       "youtube_url": "https://www.youtube.com/watch?v=QjRsVCbzd_Q",
       "thumbnail": "https://i.ytimg.com/vi/QjRsVCbzd_Q/hqdefault.jpg",
+      "card_bg": "#74615a",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -629,6 +688,7 @@
       "youtube_id": "EAZjXz885NY",
       "youtube_url": "https://www.youtube.com/watch?v=EAZjXz885NY",
       "thumbnail": "https://i.ytimg.com/vi/EAZjXz885NY/hqdefault.jpg",
+      "card_bg": "#60768e",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -643,6 +703,7 @@
       "youtube_id": "U84URkImutE",
       "youtube_url": "https://www.youtube.com/watch?v=U84URkImutE",
       "thumbnail": "https://i.ytimg.com/vi/U84URkImutE/hqdefault.jpg",
+      "card_bg": "#565d6d",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -657,6 +718,7 @@
       "youtube_id": "8_q5BwCMYks",
       "youtube_url": "https://www.youtube.com/watch?v=8_q5BwCMYks",
       "thumbnail": "https://i.ytimg.com/vi/8_q5BwCMYks/hqdefault.jpg",
+      "card_bg": "#251f21",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -671,6 +733,7 @@
       "youtube_id": "GrITwQqShZ8",
       "youtube_url": "https://www.youtube.com/watch?v=GrITwQqShZ8",
       "thumbnail": "https://i.ytimg.com/vi/GrITwQqShZ8/hqdefault.jpg",
+      "card_bg": "#465775",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -685,6 +748,7 @@
       "youtube_id": "7MlPeL-_zpk",
       "youtube_url": "https://www.youtube.com/watch?v=7MlPeL-_zpk",
       "thumbnail": "https://i.ytimg.com/vi/7MlPeL-_zpk/hqdefault.jpg",
+      "card_bg": "#707f87",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -699,6 +763,7 @@
       "youtube_id": "OIX28OQKjk8",
       "youtube_url": "https://www.youtube.com/watch?v=OIX28OQKjk8",
       "thumbnail": "https://i.ytimg.com/vi/OIX28OQKjk8/hqdefault.jpg",
+      "card_bg": "#212531",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -713,6 +778,7 @@
       "youtube_id": "DY42gCyl_Q0",
       "youtube_url": "https://www.youtube.com/watch?v=DY42gCyl_Q0",
       "thumbnail": "https://i.ytimg.com/vi/DY42gCyl_Q0/hqdefault.jpg",
+      "card_bg": "#1b1f22",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -727,6 +793,7 @@
       "youtube_id": "h4WdHZ0aoYU",
       "youtube_url": "https://www.youtube.com/watch?v=h4WdHZ0aoYU",
       "thumbnail": "https://i.ytimg.com/vi/h4WdHZ0aoYU/hqdefault.jpg",
+      "card_bg": "#4c566d",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -741,6 +808,7 @@
       "youtube_id": "R7JXb9Vqa_Q",
       "youtube_url": "https://www.youtube.com/watch?v=R7JXb9Vqa_Q",
       "thumbnail": "https://i.ytimg.com/vi/R7JXb9Vqa_Q/hqdefault.jpg",
+      "card_bg": "#3c200d",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -755,6 +823,7 @@
       "youtube_id": "9159u-1b7ws",
       "youtube_url": "https://www.youtube.com/watch?v=9159u-1b7ws",
       "thumbnail": "https://i.ytimg.com/vi/9159u-1b7ws/hqdefault.jpg",
+      "card_bg": "#6385a0",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -769,6 +838,7 @@
       "youtube_id": "D5Br4SOvrAs",
       "youtube_url": "https://www.youtube.com/watch?v=D5Br4SOvrAs",
       "thumbnail": "https://i.ytimg.com/vi/D5Br4SOvrAs/hqdefault.jpg",
+      "card_bg": "#396284",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -783,6 +853,7 @@
       "youtube_id": "cRuaa1_GBTw",
       "youtube_url": "https://www.youtube.com/watch?v=cRuaa1_GBTw",
       "thumbnail": "https://i.ytimg.com/vi/cRuaa1_GBTw/hqdefault.jpg",
+      "card_bg": "#5b5b75",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -797,6 +868,7 @@
       "youtube_id": "wGLLfNXoHsc",
       "youtube_url": "https://www.youtube.com/watch?v=wGLLfNXoHsc",
       "thumbnail": "https://i.ytimg.com/vi/wGLLfNXoHsc/hqdefault.jpg",
+      "card_bg": "#5e89b3",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -811,6 +883,7 @@
       "youtube_id": "7vanHfcMedk",
       "youtube_url": "https://www.youtube.com/watch?v=7vanHfcMedk",
       "thumbnail": "https://i.ytimg.com/vi/7vanHfcMedk/hqdefault.jpg",
+      "card_bg": "#282834",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -825,6 +898,7 @@
       "youtube_id": "7vi7O3WQMBw",
       "youtube_url": "https://www.youtube.com/watch?v=7vi7O3WQMBw",
       "thumbnail": "https://i.ytimg.com/vi/7vi7O3WQMBw/hqdefault.jpg",
+      "card_bg": "#313e4f",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -839,6 +913,7 @@
       "youtube_id": "jyI8KElrS-A",
       "youtube_url": "https://www.youtube.com/watch?v=jyI8KElrS-A",
       "thumbnail": "https://i.ytimg.com/vi/jyI8KElrS-A/hqdefault.jpg",
+      "card_bg": "#76818b",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -853,6 +928,7 @@
       "youtube_id": "TkTA2KNKtSs",
       "youtube_url": "https://www.youtube.com/watch?v=TkTA2KNKtSs",
       "thumbnail": "https://i.ytimg.com/vi/TkTA2KNKtSs/hqdefault.jpg",
+      "card_bg": "#1c243b",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -867,6 +943,7 @@
       "youtube_id": "fNU2PaHXF_8",
       "youtube_url": "https://www.youtube.com/watch?v=fNU2PaHXF_8",
       "thumbnail": "https://i.ytimg.com/vi/fNU2PaHXF_8/hqdefault.jpg",
+      "card_bg": "#203957",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -881,6 +958,7 @@
       "youtube_id": "Kn2nnpD41BA",
       "youtube_url": "https://www.youtube.com/watch?v=Kn2nnpD41BA",
       "thumbnail": "https://i.ytimg.com/vi/Kn2nnpD41BA/hqdefault.jpg",
+      "card_bg": "#2f447d",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -895,6 +973,7 @@
       "youtube_id": "5xB9maMNCeU",
       "youtube_url": "https://www.youtube.com/watch?v=5xB9maMNCeU",
       "thumbnail": "https://i.ytimg.com/vi/5xB9maMNCeU/hqdefault.jpg",
+      "card_bg": "#161f2e",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -909,6 +988,7 @@
       "youtube_id": "NxnFPSp5cK0",
       "youtube_url": "https://www.youtube.com/watch?v=NxnFPSp5cK0",
       "thumbnail": "https://i.ytimg.com/vi/NxnFPSp5cK0/hqdefault.jpg",
+      "card_bg": "#221e2d",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -923,6 +1003,7 @@
       "youtube_id": "7jSgmoZw8IY",
       "youtube_url": "https://www.youtube.com/watch?v=7jSgmoZw8IY",
       "thumbnail": "https://i.ytimg.com/vi/7jSgmoZw8IY/hqdefault.jpg",
+      "card_bg": "#0d3743",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -937,6 +1018,7 @@
       "youtube_id": "zLrt2AhjDYk",
       "youtube_url": "https://www.youtube.com/watch?v=zLrt2AhjDYk",
       "thumbnail": "https://i.ytimg.com/vi/zLrt2AhjDYk/hqdefault.jpg",
+      "card_bg": "#727d5a",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -951,6 +1033,7 @@
       "youtube_id": "c1W1NVDi1fI",
       "youtube_url": "https://www.youtube.com/watch?v=c1W1NVDi1fI",
       "thumbnail": "https://i.ytimg.com/vi/c1W1NVDi1fI/hqdefault.jpg",
+      "card_bg": "#1c2426",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -965,6 +1048,7 @@
       "youtube_id": "8ZpKbDAULKY",
       "youtube_url": "https://www.youtube.com/watch?v=8ZpKbDAULKY",
       "thumbnail": "https://i.ytimg.com/vi/8ZpKbDAULKY/hqdefault.jpg",
+      "card_bg": "#767064",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -979,6 +1063,7 @@
       "youtube_id": "ruCdY-YR1Xs",
       "youtube_url": "https://www.youtube.com/watch?v=ruCdY-YR1Xs",
       "thumbnail": "https://i.ytimg.com/vi/ruCdY-YR1Xs/hqdefault.jpg",
+      "card_bg": "#7c7956",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -993,6 +1078,7 @@
       "youtube_id": "1ay2zZVVyCY",
       "youtube_url": "https://www.youtube.com/watch?v=1ay2zZVVyCY",
       "thumbnail": "https://i.ytimg.com/vi/1ay2zZVVyCY/hqdefault.jpg",
+      "card_bg": "#886f68",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -1007,6 +1093,7 @@
       "youtube_id": "o-XgHN6TdQw",
       "youtube_url": "https://www.youtube.com/watch?v=o-XgHN6TdQw",
       "thumbnail": "https://i.ytimg.com/vi/o-XgHN6TdQw/hqdefault.jpg",
+      "card_bg": "#47515a",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -1021,6 +1108,7 @@
       "youtube_id": "7nZNOfHrzm0",
       "youtube_url": "https://www.youtube.com/watch?v=7nZNOfHrzm0",
       "thumbnail": "https://i.ytimg.com/vi/7nZNOfHrzm0/hqdefault.jpg",
+      "card_bg": "#362f13",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -1035,6 +1123,7 @@
       "youtube_id": "_oG8YuHD0f4",
       "youtube_url": "https://www.youtube.com/watch?v=_oG8YuHD0f4",
       "thumbnail": "https://i.ytimg.com/vi/_oG8YuHD0f4/hqdefault.jpg",
+      "card_bg": "#1c2522",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -1049,6 +1138,7 @@
       "youtube_id": "D3XSrhZQz3k",
       "youtube_url": "https://www.youtube.com/watch?v=D3XSrhZQz3k",
       "thumbnail": "https://i.ytimg.com/vi/D3XSrhZQz3k/hqdefault.jpg",
+      "card_bg": "#1f2211",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -1063,6 +1153,7 @@
       "youtube_id": "pTRZDUuPR8w",
       "youtube_url": "https://www.youtube.com/watch?v=pTRZDUuPR8w",
       "thumbnail": "https://i.ytimg.com/vi/pTRZDUuPR8w/hqdefault.jpg",
+      "card_bg": "#083749",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -1077,6 +1168,7 @@
       "youtube_id": "AGFyfio09co",
       "youtube_url": "https://www.youtube.com/watch?v=AGFyfio09co",
       "thumbnail": "https://i.ytimg.com/vi/AGFyfio09co/hqdefault.jpg",
+      "card_bg": "#30333c",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     },
@@ -1091,6 +1183,7 @@
       "youtube_id": "6nGSPl8sTiU",
       "youtube_url": "https://www.youtube.com/watch?v=6nGSPl8sTiU",
       "thumbnail": "https://i.ytimg.com/vi/6nGSPl8sTiU/hqdefault.jpg",
+      "card_bg": "#20232b",
       "featured": false,
       "html_body": "<p>Video embed available.</p>"
     }

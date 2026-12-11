@@ -9,11 +9,13 @@ Detour 365 – Blog generator
 
 import json
 import re
+import frontmatter
+import markdown
+
 from datetime import datetime, timedelta
 from pathlib import Path
 
-import frontmatter
-import markdown
+from blog_colors import get_dark_palette_color, FALLBACK_TEAL
 
 # ---------------------------------------------------------------------------
 # Paths
@@ -103,8 +105,11 @@ def load_markdown_posts() -> list[dict]:
             "featured": meta.get("featured", False),
             "html_body": html_body,
         }
+
         entry["thumbnail"] = get_thumbnail(entry)
+        entry["card_bg"] = get_dark_palette_color(entry["thumbnail"])
         posts.append(entry)
+
     return posts
 
 def load_youtube_videos() -> list[dict]:
@@ -133,6 +138,7 @@ def load_youtube_videos() -> list[dict]:
             "youtube_id": yt_id,
             "youtube_url": f"https://www.youtube.com/watch?v={yt_id}",
             "thumbnail": youtube_thumbnail(yt_id),
+            "card_bg": get_dark_palette_color(youtube_thumbnail(yt_id)),
             "featured": False,
             "html_body": "<p>Video embed available.</p>",
         })
@@ -169,6 +175,7 @@ def enrich_markdown_with_youtube(md_posts: list[dict], yt_videos: list[dict]) ->
             post["youtube_id"] = match["youtube_id"]
             post["youtube_url"] = match["youtube_url"]
             post["thumbnail"] = match["thumbnail"]
+            post["card_bg"] = get_dark_palette_color(match["thumbnail"]) 
             print(f"  ✓ Auto-matched '{post['title']}' → {match['youtube_id']}")
         elif len(candidates) > 1:
             print(f"  ! Multiple YouTube matches for '{post['title']}' ({post_date}) – skipping auto-match")
@@ -201,20 +208,25 @@ def write_blog_json(posts: list[dict]):
 
 def render_card(post: dict) -> str:
     type_badge = {"podcast": "Podcast", "video": "Video", "text": "Article"}.get(post["type"], "Post")
+    bg = post.get("card_bg", FALLBACK_TEAL)
     links = []
+
     if post.get("youtube_url"):
         links.append(f'<a href="{post["youtube_url"]}" target="_blank">Watch</a>')
+    """
+    --------- Use With Future Versions ----------
     if post.get("spotify_url"):
         links.append(f'<a href="{post["spotify_url"]}" target="_blank">Listen</a>')
     if post.get("source") == "markdown":
         links.append(f'<a href="posts/{post["slug"]}.html">Read notes</a>')
     else:
         links.append(f'<a href="{post.get("youtube_url", "#")}" target="_blank">Watch on YouTube</a>')
+    """
 
     return f"""
-    <article class="blog-card">
+    <article class="blog-card" style="background:{bg};">
       <img src="{post["thumbnail"]}" alt="{post["title"]}">
-      <div class="card-body">
+      <div class="card-body" style="background:{bg};">
         <span class="badge">{type_badge}</span>
         <h2>{post["title"]}</h2>
         <p class="meta">{post.get("date", "")}</p>
@@ -236,12 +248,15 @@ def write_blog_html(posts: list[dict]):
   <link rel="stylesheet" href="css/night.css">
   <style>
     .blog-grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; padding: 1rem; }}
-    .blog-card {{ background: #000000; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.08); }}
-    .blog-card img {{ width: 100%; height: 180px; object-fit: cover; }}
-    .card-body {{ padding: 1rem; }}
-    .badge {{ background: #000000; color: #fff; font-size: .75rem; padding: .2rem .5rem; border-radius: 4px; }}
-    .excerpt {{ color: #444; font-size: .95rem; }}
-    .links a {{ margin-right: .5rem; }}
+    .blog-card {{ border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.25); }}
+    .blog-card img {{ width: 100%; height: 180px; object-fit: cover; display: block; }}
+    .card-body {{ padding: 1rem; color: #e8f4f8; }}
+    .badge {{ background: rgba(255,255,255,.15); color: #fff; font-size: .75rem; padding: .2rem .5rem; border-radius: 4px; }}
+    .card-body h2 {{ color: #ffffff; margin: .5rem 0 .25rem; }}
+    .meta {{ color: #a0c4d4; font-size: .85rem; }}
+    .excerpt {{ color: #d0e6ee; font-size: .95rem; }}
+    .links a {{ color: #7ec8e3; margin-right: .5rem; text-decoration: none; }}
+    .links a:hover {{ text-decoration: underline; }}
   </style>
 </head>
 <body class="body">

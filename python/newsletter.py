@@ -139,8 +139,8 @@ def render_newsletter(context: dict) -> str:
                         <td style="padding:16px; text-align:center; border-top:1px solid #00111f;">
                             <h2 style="margin:0 0 12px; color:#f0fff8;">Next Meeting</h2>
                             <h3 style="margin:8px 0; color:#ffffff;">{context['next_podcast_date']}</h3>
-                            <h3 style="margin:8px 0; color:#ffffff;">Fellowship Time: 7:15 PM</h3>
-                            <h3 style="margin:8px 0; color:#ffffff;">Discussion Begins: 7:30 PM</h3>
+                            <h3 style="margin:8px 0; color:#ffffff;">Fellowship Time: 6:45 PM</h3>
+                            <h3 style="margin:8px 0; color:#ffffff;">Discussion Begins: 7:15 PM</h3>
                             <a href="{context['next_podcast_passage_link']}" style="color:#e1ceff; text-decoration:none;">
                                 <h3 style="margin:8px 0; color:#e1ceff;">{context['next_podcast_passage']}</h3>
                             </a>
