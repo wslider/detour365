@@ -1,12 +1,27 @@
 {
-  "updatedAt": "2026-12-11T17:12:05.158239Z",
-  "count": 79,
+  "updatedAt": "2026-12-17T17:07:51.063213Z",
+  "count": 80,
   "posts": [
+    {
+      "source": "youtube",
+      "slug": "the-humble-king-of-kings-isaiah-96-7-luke-21-20",
+      "type": "video",
+      "title": "The Humble King of Kings - Isaiah 9:6-7 & Luke 2:1-20",
+      "date": "2026-12-17",
+      "description": null,
+      "excerpt": "",
+      "youtube_id": "Enn_-HN2mpw",
+      "youtube_url": "https://www.youtube.com/watch?v=Enn_-HN2mpw",
+      "thumbnail": "https://i.ytimg.com/vi/Enn_-HN2mpw/hqdefault.jpg",
+      "card_bg": "#474036",
+      "featured": false,
+      "html_body": "<p>Video embed available.</p>"
+    },
     {
       "source": "youtube",
       "slug": "king-of-kings-part-3-melchizedek",
       "type": "video",
-      "title": "King of Kings - part 3 : Melchizedek",
+      "title": "King of Kings - Part 3 : Melchizedek",
       "date": "2026-12-09",
       "description": null,
       "excerpt": "",
