@@ -27,6 +27,7 @@ OUTPUT_DIR = ROOT / "posts"
 BLOG_HTML = ROOT / "blog.html"
 BLOG_JSON = DATA_DIR / "blog.json"
 EMBEDS_JSON = DATA_DIR / "d365_yt_embeds.json"
+PODCASTS_JSON = DATA_DIR / "podcast.json"
 
 # ---------------------------------------------------------------------------
 # Helpers
@@ -145,6 +146,44 @@ def load_youtube_videos() -> list[dict]:
 
     return videos
 
+def load_old_podcasts() -> list[dict]:
+    if not PODCASTS_JSON.exists():
+            print(f"Warning: {PODCASTS_JSON} not found")
+            return []
+    
+    data = json.loads(PODCASTS_JSON.read_text())
+    old_podcasts = []
+    cutoff_date = datetime(2024, 4, 30)
+
+    for item in data:
+        original_date = item.get("date") or ""
+        if not original_date:
+            continue
+        
+        # Parse the "YYYY Month DD" string into a datetime object
+        parsed_date = datetime.strptime(original_date, "%Y %B %d")
+        
+        # Compare as datetime objects (matches YYYY-MM-DD chronological order)
+        if parsed_date < cutoff_date:
+            old_podcasts.append({
+                        "source": "spotify",
+                        "slug": slugify(item.get("title", "untitled")),
+                        "type": "audio",
+                        "title": item.get("title", "Untitled"),
+                        "date": parsed_date.strftime("%Y-%m-%d"),
+                        "description": item.get("passage"),
+                        "excerpt": "",
+                        "youtube_id": "",
+                        "youtube_url": item.get("spotify_link"),
+                        "thumbnail": "https://detour365.org/images/detour365-logo-square.jpeg",
+                        "card_bg": get_dark_palette_color("https://detour365.org/images/detour365-logo-square.jpeg"),
+                        "featured": False,
+                        "html_body": "<p>Audio embed available.</p>",
+                    })
+        
+    return old_podcasts
+
+
 def enrich_markdown_with_youtube(md_posts: list[dict], yt_videos: list[dict]) -> list[dict]:
     """
     If a Markdown post is missing youtube_id, try to match it to a YouTube video
@@ -182,7 +221,7 @@ def enrich_markdown_with_youtube(md_posts: list[dict], yt_videos: list[dict]) ->
 
     return md_posts
 
-def merge_posts(md_posts: list[dict], yt_videos: list[dict]) -> list[dict]:
+def merge_posts(md_posts: list[dict], yt_videos: list[dict], old_podcasts: list[dict]) -> list[dict]:
     """Prefer Markdown version when a youtube_id already exists."""
     md_posts = enrich_markdown_with_youtube(md_posts, yt_videos)
 
@@ -192,6 +231,9 @@ def merge_posts(md_posts: list[dict], yt_videos: list[dict]) -> list[dict]:
     for v in yt_videos:
         if v["youtube_id"] not in used_ids:
             combined.append(v)
+
+    for op in old_podcasts:
+            combined.append(op)
 
     combined.sort(key=lambda p: (not p.get("featured", False), p.get("date") or ""), reverse=True)
     return combined
@@ -303,7 +345,8 @@ def write_individual_posts(posts: list[dict]):
 def main():
     md_posts = load_markdown_posts()
     yt_videos = load_youtube_videos()
-    posts = merge_posts(md_posts, yt_videos)
+    old_podcasts = load_old_podcasts()
+    posts = merge_posts(md_posts, yt_videos, old_podcasts)
 
     print(f"Markdown posts: {len(md_posts)}")
     print(f"YouTube-only cards: {len(posts) - len(md_posts)}")
